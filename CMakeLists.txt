@@ -14,7 +14,7 @@ find_package(Threads REQUIRED)
 
 add_executable(${PROJECT_NAME}
         main.cpp
-        #        logging_object.cpp
+        logging_object.cpp
 )
 
 
@@ -25,8 +25,6 @@ target_link_libraries(${PROJECT_NAME}
         soralog::soralog
         soralog::yaml
         soralog::fallback
-        #        yaml-cpp
-        soralog::fmt
         Threads::Threads
 )
 

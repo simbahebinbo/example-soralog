@@ -2,3 +2,5 @@
 cmake-build-debug
 build
 CMakeUserPresets.json
+.DS_Store
+.workbuddy/
