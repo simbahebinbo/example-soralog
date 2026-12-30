@@ -9,7 +9,6 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 
 find_package(soralog REQUIRED)
 find_package(yaml-cpp REQUIRED)
-#find_package(fmt REQUIRED)
 find_package(Threads REQUIRED)
 
 add_executable(${PROJECT_NAME}
